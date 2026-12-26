@@ -1,0 +1,69 @@
+# The app for iPhone, iPad and Mac. The Xcode project is generated: run ./generate.sh (needs xcodegen).
+name: Solitaire
+options:
+  deploymentTarget:
+    iOS: "18.0"
+    macOS: "15.0"
+  createIntermediateGroups: true
+configFiles:
+  Debug: Local.xcconfig
+  Release: Local.xcconfig
+packages:
+  Solitaire:
+    path: ..
+targets:
+  Solitaire:
+    type: application
+    # One target for every device, so the iPhone, iPad and Mac apps share a bundle ID and are one purchase.
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - Sources
+      - Assets.xcassets
+    dependencies:
+      - package: Solitaire
+        product: SolitaireCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.patlaplante.Solitaire
+        PRODUCT_NAME: Solitaire
+        INFOPLIST_FILE: Info.plist
+        CODE_SIGN_STYLE: Automatic
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO
+        SWIFT_EMIT_LOC_STRINGS: YES
+        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+        ENABLE_HARDENED_RUNTIME[sdk=macosx*]: YES
+        CODE_SIGN_ENTITLEMENTS[sdk=macosx*]: Solitaire-macOS.entitlements
+        SUPPORTS_MACCATALYST: NO
+  SolitaireUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - UITests
+    dependencies:
+      - target: Solitaire
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.patlaplante.Solitaire.UITests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Solitaire
+        SWIFT_VERSION: "5.0"
+schemes:
+  Solitaire:
+    build:
+      targets:
+        Solitaire: all
+        SolitaireUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - SolitaireUITests
+    archive:
+      config: Release

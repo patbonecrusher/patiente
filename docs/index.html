@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solitaire Collection — Seventeen free solitaire games for iPhone, iPad and Mac</title>
+    <meta name="description" content="Completely free solitaire for iPhone, iPad and Mac with no ads: Klondike, Spider, FreeCell, Pyramid, TriPeaks and twelve more, with hints, unlimited undo and winnable deals. Open source.">
+    <meta property="og:title" content="Solitaire Collection for iPhone, iPad and Mac">
+    <meta property="og:description" content="Completely free, no ads. Seventeen solitaire games with hints, unlimited undo and winnable deals.">
+    <meta property="og:image" content="https://patbonecrusher.github.io/patiente/screenshot-1.png">
+    <link rel="icon" type="image/png" href="icon.png">
+    <style>
+        :root { --bg: #0d2a1f; --surface: #133628; --surface-2: #1a4433; --text: #f2f6f3; --muted: #9db5a8; --accent: #f2c14e; --radius: 16px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+        a { color: var(--accent); }
+        .hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 5rem 1.5rem 3rem; position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: -45%; left: 50%; transform: translateX(-50%); width: 900px; height: 900px; pointer-events: none; background: radial-gradient(circle, rgba(46,125,91,0.45) 0%, rgba(242,193,78,0.05) 45%, transparent 70%); }
+        .hero-icon { width: 160px; height: 160px; margin-bottom: 2rem; position: relative; }
+        .hero h1 { font-family: 'New York', Georgia, serif; font-size: clamp(2.6rem, 6vw, 4.5rem); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 1rem; position: relative; }
+        .hero p { font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--muted); max-width: 640px; margin-bottom: 2.5rem; position: relative; }
+        .cta { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; position: relative; }
+        .btn { display: inline-flex; align-items: center; padding: 0.9rem 1.8rem; border-radius: 12px; font-weight: 600; text-decoration: none; color: var(--text); background: var(--surface); border: 1px solid rgba(255,255,255,0.1); transition: all 0.2s ease; }
+        .btn:hover { background: var(--surface-2); border-color: var(--accent); transform: translateY(-2px); }
+        .btn-primary { background: var(--accent); color: #1b1608; border-color: transparent; }
+        .note { margin-top: 1.5rem; color: var(--muted); font-size: 0.9rem; position: relative; }
+        .shots { padding: 1rem 1.5rem 4rem; display: flex; gap: 1.5rem; max-width: 1100px; margin: 0 auto; justify-content: center; flex-wrap: wrap; }
+        .shots img { width: min(300px, 80vw); height: auto; border-radius: 28px; border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 30px 60px rgba(0,0,0,0.5); }
+        .games { max-width: 900px; margin: 0 auto 3rem; padding: 0 1.5rem; text-align: center; color: var(--muted); }
+        .games h2 { color: var(--text); margin-bottom: 0.8rem; }
+        .games ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+        .games li { background: var(--surface); border-radius: 999px; padding: 0.35rem 0.9rem; color: var(--text); font-size: 0.95rem; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; max-width: 1100px; margin: 0 auto; padding: 0 1.5rem 5rem; }
+        .card { background: var(--surface); border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius); padding: 1.5rem; }
+        .card h3 { margin-bottom: 0.4rem; }
+        .card p { color: var(--muted); font-size: 0.95rem; }
+        footer { text-align: center; color: var(--muted); padding: 2rem 1.5rem 3rem; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.06); }
+    </style>
+</head>
+<body>
+<section class="hero">
+    <img class="hero-icon" src="icon.png" alt="Solitaire Collection app icon">
+    <h1>Solitaire Collection</h1>
+    <p><strong style="color: var(--text)">Completely free. No ads. No purchases. No account.</strong><br>Seventeen solitaire games with clear rules, hints, unlimited undo and deals you can win. Native on iPhone, iPad and Mac, and open source.</p>
+    <div class="cta">
+        <a class="btn btn-primary" href="https://apps.apple.com/search?term=Solitaire%20Collection">Download on the App Store</a>
+        <a class="btn" href="https://github.com/patbonecrusher/patiente">Source on GitHub</a>
+        <a class="btn" href="privacy.html">Privacy</a>
+    </div>
+    <p class="note">For iPhone and iPad with iOS 18 or later, and Macs with macOS 15 or later. Free on the App Store.</p>
+</section>
+<section class="shots">
+    <img src="screenshot-1.png" alt="A game of Klondike with a hint showing">
+    <img src="screenshot-2.png" alt="The list of seventeen games">
+    <img src="screenshot-3.png" alt="A game of Spider">
+</section>
+<section class="games">
+    <h2>Seventeen games</h2>
+    <ul>
+        <li>Klondike</li><li>Spider</li><li>FreeCell</li><li>Pyramid</li><li>TriPeaks</li><li>Golf</li><li>Yukon</li><li>Forty Thieves</li><li>Canfield</li>
+        <li>Scorpion</li><li>Baker's Dozen</li><li>Aces Up</li><li>Clock</li><li>Beleaguered Castle</li><li>Gaps</li><li>Easthaven</li><li>Calculation</li>
+    </ul>
+</section>
+<section class="features">
+    <div class="card"><h3>Free, with no ads</h3><p>No banners, no videos between games, no coins, no subscriptions, no account. Nothing is for sale and nothing is tracked.</p></div>
+    <div class="card"><h3>Hints that help</h3><p>Ask for a hint and the cards to move light up, along with where they go. It also tells you when a game can no longer be won.</p></div>
+    <div class="card"><h3>Undo everything</h3><p>Take back moves one by one, all the way to the start, and redo them if you change your mind.</p></div>
+    <div class="card"><h3>Deals you can win</h3><p>Turn on winnable deals and every new game is one the computer has already solved.</p></div>
+    <div class="card"><h3>Learn any game</h3><p>Every game comes with clear instructions, in English, French and Spanish.</p></div>
+    <div class="card"><h3>iPhone, iPad, Mac and iPhone Duo</h3><p>The table fills whatever screen it is on. A real Mac app with menus and shortcuts. On a Duo held half open, the cards take one half and the controls the other.</p></div>
+</section>
+<footer>MIT licensed. © 2026 Patrick Laplante. <a href="https://github.com/patbonecrusher/patiente">GitHub</a> · <a href="privacy.html">Privacy</a></footer>
+</body>
+</html>
